@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Recent projects by DBL Tech.">
+  <title>Portfolio | DBL Tech</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="DBL Tech home">
+        <span class="logo-mark" aria-hidden="true">DBL</span>
+        <span>DBL <span class="accent">Tech</span></span>
+      </a>
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false">☰ Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="has-dropdown">
+          <button class="dropdown-btn" aria-expanded="false" aria-haspopup="true">Services ▾</button>
+          <ul class="dropdown">
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="services.html#development">Web &amp; App Development</a></li>
+            <li><a href="services.html#marketing">Digital Marketing</a></li>
+            <li><a href="services.html#cloud">Cloud &amp; IT Support</a></li>
+            <li><a href="services.html#security">Cyber Security</a></li>
+          </ul>
+        </li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Our Portfolio</h1>
+        <p>Explore some of the projects we have delivered for our clients.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Portfolio</span></nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+          <button class="filter-btn" data-filter="marketing" aria-pressed="false">Digital Marketing</button>
+          <button class="filter-btn" data-filter="app" aria-pressed="false">Mobile Apps</button>
+          <button class="filter-btn" data-filter="cloud" aria-pressed="false">Cloud</button>
+        </div>
+        <div class="grid grid-3">
+          <article class="card media portfolio-item" data-category="web">
+            <img src="images/project-1.svg" alt="Preview of the RetailHub E-commerce Platform project">
+            <div class="card-body">
+              <span class="tag">Web Development</span>
+              <h3>RetailHub E-commerce Platform</h3>
+              <p>Online store with 40% faster checkout and 2x conversions.</p>
+            </div>
+          </article>
+          <article class="card media portfolio-item" data-category="marketing">
+            <img src="images/project-2.svg" alt="Preview of the GreenLeaf SEO Campaign project">
+            <div class="card-body">
+              <span class="tag">Digital Marketing</span>
+              <h3>GreenLeaf SEO Campaign</h3>
+              <p>Organic traffic up 180% in 6 months through SEO and content.</p>
+            </div>
+          </article>
+          <article class="card media portfolio-item" data-category="app">
+            <img src="images/project-3.svg" alt="Preview of the FitTrack Mobile App project">
+            <div class="card-body">
+              <span class="tag">Mobile App</span>
+              <h3>FitTrack Mobile App</h3>
+              <p>Fitness app with 50,000+ downloads on iOS and Android.</p>
+            </div>
+          </article>
+          <article class="card media portfolio-item" data-category="cloud">
+            <img src="images/project-4.svg" alt="Preview of the MediCare Cloud Migration project">
+            <div class="card-body">
+              <span class="tag">Cloud</span>
+              <h3>MediCare Cloud Migration</h3>
+              <p>Moved a healthcare provider to secure, scalable cloud hosting.</p>
+            </div>
+          </article>
+          <article class="card media portfolio-item" data-category="web">
+            <img src="images/project-5.svg" alt="Preview of the SecureBank Portal project">
+            <div class="card-body">
+              <span class="tag">Web Development</span>
+              <h3>SecureBank Portal</h3>
+              <p>Customer banking portal with multi-factor authentication.</p>
+            </div>
+          </article>
+          <article class="card media portfolio-item" data-category="marketing">
+            <img src="images/project-6.svg" alt="Preview of the UrbanEats Social Campaign project">
+            <div class="card-body">
+              <span class="tag">Digital Marketing</span>
+              <h3>UrbanEats Social Campaign</h3>
+              <p>Social ads campaign reaching 1.2M people with 6x ROI.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Have a project in mind?</h2>
+        <p>We'd love to help bring your idea to life.</p>
+        <a href="contact.html" class="btn">Get a Free Quote</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>DBL Tech</h2>
+        <p>IT solutions and digital marketing that help businesses grow, compete and succeed online.</p>
+        <div class="social">
+          <a href="#" aria-label="DBL Tech on Facebook">f</a>
+          <a href="#" aria-label="DBL Tech on LinkedIn">in</a>
+          <a href="#" aria-label="DBL Tech on X">X</a>
+          <a href="#" aria-label="DBL Tech on Instagram">ig</a>
+        </div>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Support</h2>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Get in touch</h2>
+        <address style="font-style:normal">
+          123 Tech Park Avenue<br>Business District<br>
+          <a href="tel:+10000000000">+1 (000) 000-0000</a><br>
+          <a href="mailto:info@dbltech.example">info@dbltech.example</a>
+        </address>
+        <form class="newsletter" novalidate>
+          <label for="nl-email" class="sr-only">Email for newsletter</label>
+          <input type="email" id="nl-email" placeholder="Your email">
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="newsletter-msg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span class="year">2026</span> DBL Tech. All rights reserved.</p>
+      <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms &amp; Conditions</a></p>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
